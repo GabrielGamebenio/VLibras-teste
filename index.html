@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cursos Técnicos - Etec Darcy Pereira de Moraes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Etec Darcy Pereira de Moraes</h1>
+        <p class="location">Itapetininga / SP</p>
+    </header>
+    
+    <div class="course">
+        <h2>Informática para Internet</h2>
+        <div class="course-image">
+            <div class="placeholder">
+            </div>
+        </div>
+        <p>O técnico em Informática para Internet cria e mantém sites e aplicativos web, integrando design, banco de dados e programação para a internet.</p>
+        
+        <div class="details">
+            <h3>Detalhes</h3>
+            <div class="detail-item"><strong>Período:</strong> Tarde</div>
+            <div class="detail-item"><strong>Duração:</strong> 3 anos</div>
+            <div class="detail-item"><strong>Áreas de Atuação:</strong> Desenvolvimento Web, E-commerce, Marketing Digital, Suporte Técnico.</div>
+        </div>
+    </div>
+    
+    <div class="course">
+        <h2>Desenvolvimento de Sistemas</h2>
+        <div class="course-image">
+            <div class="placeholder2">
+            </div>
+        </div>
+        <p>O técnico em Desenvolvimento de Sistemas projeta, codifica e implementa sistemas computacionais, solucionando problemas e automatizando processos em diversas áreas.</p>
+        
+        <div class="details">
+            <h3>Detalhes</h3>
+            <div class="detail-item"><strong>Período:</strong> Noite</div>
+            <div class="detail-item"><strong>Duração:</strong> 3 anos</div>
+            <div class="detail-item"><strong>Áreas de Atuação:</strong> Programação, Análise de Sistemas, Banco de Dados, Qualidade de Software.</div>
+        </div>
+    </div>
+    
+    <footer>
+        &copy; 2025 Etec Darcy Pereira de Moraes
+    </footer>
+
+    <!-- Widget VLibras -->
+    <div vw class="enabled">
+        <div vw-access-button class="active"></div>
+        <div vw-plugin-wrapper>
+            <div class="vw-plugin-top-wrapper"></div>
+        </div>
+    </div>
+    
+    <!-- Script do VLibras -->
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+    <script>
+        // Inicializa o widget do VLibras quando a página carregar
+        window.onload = function() {
+            if (typeof VLibras !== 'undefined') {
+                new window.VLibras.Widget('https://vlibras.gov.br/app');
+                console.log('Widget VLibras carregado com sucesso!');
+            } else {
+                console.error('VLibras não foi carregado corretamente.');
+            }
+        };
+        
+        // Alternativa para garantir que o widget seja carregado
+        document.addEventListener('DOMContentLoaded', function() {
+            // Verifica se o script do VLibras foi carregado
+            if (window.VLibras) {
+                new window.VLibras.Widget('https://vlibras.gov.br/app');
+            } else {
+                // Tenta recarregar se não estiver disponível
+                setTimeout(function() {
+                    if (window.VLibras) {
+                        new window.VLibras.Widget('https://vlibras.gov.br/app');
+                    } else {
+                        console.error('Falha ao carregar o VLibras.');
+                    }
+                }, 1000);
+            }
+        });
+    </script>
+</body>
+</html>
